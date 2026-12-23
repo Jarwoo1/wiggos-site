@@ -1,0 +1,10 @@
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#14163a);--ink:light-dark(#1d1f3a,#f3f2ff);--accent:#ff7a95}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif}
+header{background:#24275e;color:#fff;padding:24px 16px;text-align:center}
+header img{width:96px;height:96px}
+header h1{margin:8px 0 0;font-size:34px;line-height:1.1}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+h2{font-size:22px;margin-top:32px}
+a{color:var(--accent)}
+footer{text-align:center;font-size:14px;padding:24px 16px;opacity:.8}
